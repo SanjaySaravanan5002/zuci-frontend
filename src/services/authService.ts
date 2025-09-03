@@ -6,7 +6,7 @@ export interface User {
   id: string;
   name: string;
   email: string;
-  role: 'admin' | 'washer';
+  role: 'superadmin' | 'admin' | 'limited_admin' | 'washer';
 }
 
 export interface LoginResponse {
