@@ -4,9 +4,5 @@
       "source": "/(.*)",
       "destination": "/index.html"
     }
-  ],
-  "env": {
-    "VITE_Google_map_api": "@vite-google-map-api",
-    "VITE_API_BASE_URL": "@vite-api-base-url"
-  }
+  ]
 }
